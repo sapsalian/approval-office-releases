@@ -4,13 +4,13 @@
 
 **Send a PDF through an office approval chain.<br>Get back the same form with signatures in the right boxes.**
 
-![Windows](https://img.shields.io/badge/Windows-64--bit-1967bd) ![Network](https://img.shields.io/badge/Network-office_LAN-087669) ![Status](https://img.shields.io/badge/Release-pilot-925011)
+![Windows](https://img.shields.io/badge/Windows-64--bit-1967bd) ![Network](https://img.shields.io/badge/Network-office_LAN-087669)
 
 **English** · [한국어](README.ko.md) · [Latest update](https://github.com/sapsalian/approval-office-releases/releases/latest)
 
 ![A sample inspection report is returned, corrected, signed and ready to print](docs/demo.en.gif)
 
-<sub>Staged example with fictional staff, a sample report and test signatures. The app interface is in Korean.</sub>
+<sub>Staged example with fictional staff, a sample report and practice signatures. The app interface is in Korean.</sub>
 
 </div>
 
@@ -23,23 +23,23 @@ A reviewer asks for the inspection scope to be added. The author replaces the PD
 | On the form | In Approval Office |
 |---|---|
 | Four empty signature boxes | Preview the signing positions before sending. Adjust the boxes if detection misses the form. |
-| A manager signs for the final approver | A diagonal line marks the skipped box. The manager’s signature appears in the final box. |
+| A manager signs for the final approver | A diagonal line and the word 전결 mark the delegated box. The manager’s signature appears in the final box. |
 | A corrected report | The latest PDF opens first. Earlier copies and their review history stay available until removal. |
 | A stack of finished reports | Select the set in **결재 완료** to print in order or download a ZIP. |
 
 ## Getting started
 
-This is the **public update and documentation repository** for the Windows pilot. The release asset `ApprovalServer.update` is consumed by an installed server. For a first installation, get the server ZIP from your office administrator.
+This is the **public update and documentation repository** for Approval Office on Windows. The release asset `ApprovalServer.update` is consumed by an installed server. For a first installation, get the server ZIP from your office administrator.
 
-1. **Administrator** · Extract the server ZIP on one PC and run `전자결재 서버.exe`. Choose **서버 시작**, then add two test users.
-2. **Employee** · Get `전자결재 직원용.zip` from that server. Extract it, run `전자결재.exe`, set a password and register a test signature.
+1. **Administrator** · Extract the server ZIP on one PC and run `전자결재 서버.exe`. Choose **서버 시작**, then add your staff with **직원 추가**.
+2. **Employee** · Get `전자결재 직원용.zip` from that server. Extract it, run `전자결재.exe`, set a password and register a signature.
 3. **Try a round trip** · Drop a sample PDF on Home, choose a reviewer and send it. Sign in as the reviewer, return it with a comment, then check the corrected copy and approve it.
 
-Already installed? Open **업데이트 → 지금 확인**. Once everyone has saved their work, choose **지금 다시 시작**. Refresh the employee browser after the server restarts.
+Already installed? When a new version is ready, **업데이트하기** appears at the top of the server window. Once everyone has saved their work, choose it, then **지금 서버 재시작**. Refresh the employee browser after the server restarts.
 
 ## Before using real documents
 
-- Use test data until your organization has approved the pilot. Anyone who knows an unused ID can set its first password. Create accounts when the intended users are present.
+- Anyone who knows an unused ID can set its first password. Create accounts when the intended users are present.
 - A signature is a rendered image. With an unchanged route, the default resubmission policy reuses earlier approvals. Choose a full review if the change needs renewed consent.
 - A new server enables cleanup after **90 days from final approval**. Check the setting before relying on the server for retention. Keep separate backups.
 - Keep employee packages, reports, migration files and codes off GitHub.
