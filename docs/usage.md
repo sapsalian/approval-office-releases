@@ -4,12 +4,12 @@
 
 The app uses Korean labels. The labels below match the buttons you will see.
 
-## Set up two test accounts
+## Set up your staff
 
-1. Connect two 64-bit Windows PCs to the same office network. Extract the server ZIP on just one. Open `전자결재 서버.exe` and choose **서버 시작**. If several addresses appear, select the network shared by the employee PC.
-2. Use **직원 추가** twice. Create IDs only when the intended users can claim them immediately. The first person to claim an unused ID sets its password.
-3. Choose **직원용 파일 폴더 열기**. Share only `전자결재 직원용.zip`. The server PC can open **내 결재함** directly.
-4. On the other PC, extract the entire employee ZIP. Keep `office.json` beside `전자결재.exe`. Run the app, enter the ID and set a password twice. Add a test signature by drawing, uploading a photo or using a supported pad.
+1. Connect two 64-bit Windows PCs to the same office network. Extract the server ZIP on just one. Open `전자결재 서버.exe` and choose **서버 시작**. The network is chosen automatically. If the app asks, select the one shared by the employee PC.
+2. Add each person with **직원 추가**. Create IDs only when the intended users can claim them immediately. The first person to claim an unused ID sets its password.
+3. Choose **직원용 파일 전달**. Share only `전자결재 직원용.zip`. The server PC can use **내 결재함 열기** directly.
+4. On the other PC, extract the entire employee ZIP. Keep `office.json` beside `전자결재.exe`. Run the app, enter the ID and set a password twice. Add a signature by drawing, uploading a photo or using a supported pad.
 
 ## Send and review a PDF
 
@@ -26,13 +26,13 @@ A return goes directly to the author. Reusing a route normally resumes at the re
 
 ## Operate the server
 
-Closing with **X** hides the window. Run the same executable to open it again. Automatic startup requires signing in to the same Windows account. Keep the PC awake. For connection issues, check **연결 점검** and the network address before redistributing an employee ZIP.
+Closing with **X** hides the window. Click the green pen icon near the clock to open it again. Automatic startup requires signing in to the same Windows account. Keep the PC awake. For connection issues, check **설정 → 연결 점검** and the network address before redistributing an employee ZIP.
 
-Backups run on startup, hourly and at normal shutdown. Keep a separate device for backups. The last successful snapshot for each of the seven latest backup dates is retained. New databases enable cleanup 90 days after final approval. Check **저장공간 관리** for the active policy. Cleanup can remove the entire completed revision chain after a successful backup, even if it was never printed.
+Backups run on startup, every 15 minutes and at normal shutdown. Keep a separate device for backups. The last successful snapshot for each of the seven latest backup dates is retained. New databases enable cleanup 90 days after final approval. Check **설정 → 저장공간 관리** for the active policy. Cleanup can remove the entire completed revision chain after a successful backup, even if it was never printed.
 
 ## Move to another PC
 
-1. Use version 2026122608 or later. Have employees save their work and pause. Attach backup and archive devices. Select **서버 이전 파일 만들기** on the old PC and pick an approved USB folder. This stops the server. Record the 16-character transfer code separately.
+1. Use version 2026122608 or later. Have employees save their work and pause. Attach backup and archive devices. Select **설정 → 서버 이전 파일 만들기** on the old PC and pick an approved USB folder. This stops the server. Record the 16-character transfer code separately.
 2. On a clean Windows profile with the same or a newer version, open the server app. Before starting a blank server, choose **기존 서버 자료 가져오기**. Select the `.approval` file and enter the code. Verify the date, counts and retention settings before confirming.
 3. Reconnect existing storage devices if prompted. If you defer, backups use the new PC until reconfigured. Choose the local address if needed. Check a pending document, a signature, a finished PDF and a fresh backup.
 4. The new server issues a new certificate. Give everyone the newly generated employee ZIP even if the IP address stayed the same. Sign out of Windows on employee PCs, sign in, extract into a new folder and test one connection first.
